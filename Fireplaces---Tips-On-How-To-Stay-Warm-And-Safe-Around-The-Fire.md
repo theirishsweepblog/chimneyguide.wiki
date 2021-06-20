@@ -1,3 +1,5 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Ffireplace&psig=AOvVaw3RGnMI3G8weJTtg6dCkkA1&ust=1624284156488000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCLja_J6wpvECFQAAAAAdAAAAABAD)
+
 
 While the weather outside may be cold and snowy, the need to keep warm on the inside becomes the number one priority and this is when many people look to their fireplace for help.
 
